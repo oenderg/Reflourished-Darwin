@@ -342,7 +342,7 @@ Every run that builds Windows ends with the `smoke` job: each portable zip on a 
 CPU (x64 on `windows-2025`, ARM64 on `windows-11-arm`), started twice by
 `runtime/win/smoke-test.ps1`. The first start is a new player's, with only the OBB (from the
 `obb_urls` in `data/game-*.json`, kept in the Actions cache): the x64 copy translates the game first,
-which took 17 minutes on the runner's 4 cores (1001 s, 3.8 cores busy; 2 minutes on a 24-thread PC). A start passes once the log's 5 s frame line
+which takes about 10 seconds on the runner's 4 cores (9.6 s, with ScarletNX's own x86-64 back end; with LLVM it took 17 minutes). A start passes once the log's 5 s frame line
 shows frames drawn; the second must also find the x64 translation the first saved. The runners have
 no GPU, so ANGLE draws through Windows' software renderer: the frames count, the frame rate does
 not. Each start must also draw the right picture: a picture of the game's window (`PrintWindow`, so other
