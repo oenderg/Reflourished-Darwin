@@ -468,7 +468,10 @@ hard-coded libRFLib addresses to relocate; its game and cursor addresses are in 
 libPVZ2. R01's read-only strings add `hollows` as well as changing the tag and build time.
 R02 (built 2026-11-17 15:09, SHA-256 `74e44939...`, timestamp 1794958564) asks for the same 453
 sites again (a `HUSK_HOOK_TRACE=1` Mac run, `aot-hook-sites.py --check`); its strings add
-`ZombieSolarSageEnlightened`. The mod's content updates (its CDN pushes) need no new build: the
+`ZombieSolarSageEnlightened`. R03 (built 2026-12-17 00:19, SHA-256 `47ad2bae...`, timestamp
+1797484812) asks for 456: three new sites (`0x97fdc4`, `0xa42790`, `0xcb2a28`), none of them
+functions the driver uses. Its strings add `roman_healer_veteran` and Beghouled pieces for nine
+plants. The mod's content updates (its CDN pushes) need no new build: the
 game downloads `mc_<version>.json` and `<version>.main.tar` from the mod's server at every start.
 A build pins one library (`mod_lib` in `data/game-<version>.json`, put into a copy of the APK by
 `scripts/mod-lib.py`). The link names only the newest file, so a build that wants a given one

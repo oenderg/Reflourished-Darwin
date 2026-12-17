@@ -4,7 +4,7 @@
   "library": "libPVZ2.so",
   "site": "the hooked function's address in the library (guest virtual address)",
   "recorded": "converter/aot-hook-sites.py, from a HUSK_HOOK_TRACE=1 run of a converted build",
-  "count": 453
+  "count": 456
  },
  "hooks": [
   {
@@ -239,6 +239,9 @@
    "site": 9925736
   },
   {
+   "site": 9960900
+  },
+  {
    "site": 9966356
   },
   {
@@ -312,6 +315,9 @@
   },
   {
    "site": 10750012
+  },
+  {
+   "site": 10758032
   },
   {
    "site": 10781448
@@ -693,6 +699,9 @@
   },
   {
    "site": 13302980
+  },
+  {
+   "site": 13314600
   },
   {
    "site": 13542192
