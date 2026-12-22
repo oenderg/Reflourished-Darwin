@@ -471,7 +471,10 @@ sites again (a `HUSK_HOOK_TRACE=1` Mac run, `aot-hook-sites.py --check`); its st
 `ZombieSolarSageEnlightened`. R03 (built 2026-12-17 00:19, SHA-256 `47ad2bae...`, timestamp
 1797484812) asks for 456: three new sites (`0x97fdc4`, `0xa42790`, `0xcb2a28`), none of them
 functions the driver uses. Its strings add `roman_healer_veteran` and Beghouled pieces for nine
-plants. The mod's content updates (its CDN pushes) need no new build: the
+plants. The mod then rebuilt R03 without a new number (built 2026-12-18 22:51, SHA-256 `3d284a18...`,
+timestamp 1797652291; the title screen still says 1.5.0-R03, only the build time under it differs). It
+asks for the same 456 sites, and its strings add two Feastivus zombies' pictures
+(`zombie_feastivus_cavalry`, `zombie_feastivus_queen_imp`). The mod's content updates (its CDN pushes) need no new build: the
 game downloads `mc_<version>.json` and `<version>.main.tar` from the mod's server at every start.
 A build pins one library (`mod_lib` in `data/game-<version>.json`, put into a copy of the APK by
 `scripts/mod-lib.py`). The link names only the newest file, so a build that wants a given one

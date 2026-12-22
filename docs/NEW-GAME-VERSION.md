@@ -59,6 +59,9 @@ Since 1.5.0 the mod also replaces its own library after the APK is installed, so
 (the link then serves that one, and a build without a kept copy stops with a message): change
 `mod_lib` and `libs_sha256`, write the hook table again (step 3), and attach the new file to the
 build-inputs draft as `libRFLib-<mod_lib version>.so` ([RELEASING.md](RELEASING.md)).
+The mod can publish a changed library under the same version (R03 was, two days after the first): then
+add the feed's timestamp to `version` (`1.5.0-R03-1797652291`), so the kept copy gets a name of its own and
+builds of the older commits still find theirs.
 
 The version is also written in these places (search for the old version number):
 
