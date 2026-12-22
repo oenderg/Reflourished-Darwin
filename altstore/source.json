@@ -20,6 +20,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.5.8",
+          "buildVersion": "10508",
+          "date": "2026-12-22",
+          "localizedDescription": "Reflourished 1.5.8. Sound that keeps up with the game, and the mod's newest update.\n\n• Sounds now play much closer to what you see: about 170 ms sooner on iPhone, iPad and Mac, and about as much on Windows.\n• The mod's newest 1.5.0-R03 update, with its changes from December.\n• Windows (Intel and AMD PCs): getting the game ready on the first start now takes seconds instead of minutes, and the download is much smaller. This happens once more after updating.",
+          "downloadURL": "https://github.com/oenderg/Reflourished-Darwin/releases/download/v1.5.8/PvZ2-Reflourished-1.5.0-Darwin-1.5.8-iOS.ipa",
+          "size": 55370916,
+          "minOSVersion": "15.5"
+        },
+        {
           "version": "1.5.5",
           "buildVersion": "10505",
           "date": "2026-11-20",
