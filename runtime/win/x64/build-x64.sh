@@ -41,6 +41,7 @@ if [ ! -f "$OUT/libz-guest.a" ]; then
 fi
 
 . "$H/sources.sh"
+. "$H/win-version.sh"
 # Only the host and the updates module differ between the two programs.
 UPD_DEFS="-DPVZ2_UPDATES=0"; UPD_EXTRA=""; UPD_LIBS=""
 case "$target" in
@@ -73,9 +74,10 @@ for f in $SRCS; do
 done
 if [ "$target" = game ] || [ "$target" = game-portable ]; then
     RC="$OBJ/win-manifest.o"
-    if [ ! -f "$RC" ] || [ "$H/win-manifest.rc" -nt "$RC" ] || [ "$H/win-manifest.xml" -nt "$RC" ] || [ "$H/pvz2.ico" -nt "$RC" ]; then
+    win_version_header "$OBJ" "PvZ2 Reflourished" "$VERSION" "$(basename "$EXE")"
+    if [ ! -f "$RC" ] || [ "$H/win-manifest.rc" -nt "$RC" ] || [ "$H/win-manifest.xml" -nt "$RC" ] || [ "$H/pvz2.ico" -nt "$RC" ] || [ "$OBJ/win-version.h" -nt "$RC" ]; then
         echo "  windres win-manifest.rc"
-        $WINDRES -I"$H" -O coff -i "$H/win-manifest.rc" -o "$RC"
+        $WINDRES -I"$H" -I"$OBJ" -O coff -i "$H/win-manifest.rc" -o "$RC"
     fi
     OBJS="$OBJS $RC"
     # The dark mode library and its one C++ shim (runtime/win/build-darkmode.sh).
